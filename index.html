@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>luluat. 어드민 기획 자료</title>
+<style>
+  :root { --ink:#1a1a1a; --sub:#6b6b6b; --line:#e6e6e6; --bg:#fafafa; --accent:#ff5a5f; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+  main { max-width:880px; margin:0 auto; padding:56px 24px 80px; }
+  header h1 { font-size:28px; margin:0 0 6px; letter-spacing:-0.02em; }
+  header h1 span { color:var(--accent); }
+  header p { margin:0; color:var(--sub); font-size:15px; }
+  section { margin-top:44px; }
+  h2 { font-size:13px; font-weight:600; color:var(--sub); text-transform:uppercase; letter-spacing:0.06em; margin:0 0 12px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:12px; }
+  a.card { display:block; padding:20px; background:#fff; border:1px solid var(--line); border-radius:12px; text-decoration:none; color:inherit; transition:border-color .15s, transform .15s; }
+  a.card:hover { border-color:var(--ink); transform:translateY(-2px); }
+  a.card strong { display:block; font-size:16px; margin-bottom:4px; }
+  a.card small { color:var(--sub); font-size:13px; }
+  .thumbs { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:12px; }
+  .thumbs a { display:block; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; text-decoration:none; color:inherit; }
+  .thumbs img { display:block; width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top; background:#f0f0f0; }
+  .thumbs span { display:block; padding:10px 14px; font-size:14px; }
+  ul.files { list-style:none; margin:0; padding:0; background:#fff; border:1px solid var(--line); border-radius:12px; }
+  ul.files li + li { border-top:1px solid var(--line); }
+  ul.files a { display:flex; justify-content:space-between; gap:12px; padding:14px 18px; text-decoration:none; color:inherit; font-size:15px; }
+  ul.files a:hover { background:#f5f5f5; }
+  ul.files em { font-style:normal; color:var(--sub); font-size:12px; flex-shrink:0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>luluat<span>.</span> 어드민 기획 자료</h1>
+    <p>리뷰 관리 화면 초안, 시술·상품 개선안, 운영 매뉴얼 모음</p>
+  </header>
+
+  <section>
+    <h2>리뷰 관리 화면 초안</h2>
+    <div class="cards">
+      <a class="card" href="리뷰관리_화면초안/리뷰관리_프로토타입.html">
+        <strong>클릭 프로토타입</strong>
+        <small>룰루앳 관리자 · 클리닉 담당자 화면을 직접 눌러보기</small>
+      </a>
+      <a class="card" href="리뷰관리_화면초안/화면목록.html">
+        <strong>화면 목록</strong>
+        <small>화면 10개 한눈에 보기</small>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>시술·상품 UX 개선안 와이어프레임</h2>
+    <div class="thumbs">
+      <a href="개선안_와이어프레임/01_시술과상품_등록흐름.png"><img src="개선안_와이어프레임/01_시술과상품_등록흐름.png" alt="" loading="lazy"><span>01 시술과 상품 등록 흐름</span></a>
+      <a href="개선안_와이어프레임/02_대표단위_입력안내.png"><img src="개선안_와이어프레임/02_대표단위_입력안내.png" alt="" loading="lazy"><span>02 대표 단위 입력 안내</span></a>
+      <a href="개선안_와이어프레임/03_노출결과_미리보기.png"><img src="개선안_와이어프레임/03_노출결과_미리보기.png" alt="" loading="lazy"><span>03 노출 결과 미리보기</span></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>문서 (다운로드)</h2>
+    <ul class="files">
+      <li><a href="클리닉_운영매뉴얼_시술상품_이벤트_쉬운설명_v4.pptx" download>운영 매뉴얼 · 시술상품·이벤트 쉬운 설명 v4 <em>PPTX</em></a></li>
+      <li><a href="클리닉_운영매뉴얼_시술상품_이벤트_쉬운설명_v3.pptx" download>운영 매뉴얼 · 시술상품·이벤트 쉬운 설명 v3 <em>PPTX</em></a></li>
+      <li><a href="클리닉_운영매뉴얼_시술상품_이벤트_v2.pptx" download>운영 매뉴얼 · 시술상품·이벤트 v2 <em>PPTX</em></a></li>
+      <li><a href="클리닉_시술상품_운영매뉴얼_v02.docx" download>클리닉 시술상품 운영 매뉴얼 v02 <em>DOCX</em></a></li>
+      <li><a href="클리닉_어드민_운영매뉴얼_초안.docx" download>클리닉 어드민 운영 매뉴얼 초안 <em>DOCX</em></a></li>
+      <li><a href="시술상품_UX개선안_와이어프레임_v03.docx" download>시술상품 UX 개선안 와이어프레임 v03 <em>DOCX</em></a></li>
+      <li><a href="시술상품_개선검토_수정요청_v02.docx" download>시술상품 개선 검토 · 수정 요청 v02 <em>DOCX</em></a></li>
+      <li><a href="어드민_인수인계_검증및개선검토.docx" download>어드민 인수인계 검증 및 개선 검토 <em>DOCX</em></a></li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
